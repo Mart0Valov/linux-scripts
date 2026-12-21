@@ -1,2 +1,5 @@
 # linux-scripts
-Repo hodling all the scripts I'll be writing in order to learn Linux.
+Repo holding all the scripts I'll be creating in order to learn Linux.
+
+## This is a first commit in order to test it all.
+
